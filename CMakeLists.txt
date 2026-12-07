@@ -12,7 +12,7 @@ include_directories(include)
 # 3. List all .cpp source files under a single add_executable command
 add_executable(${PROJECT_NAME}
     src/main.cpp
-    src/Emplyoee.cpp
+    src/Employee.cpp
     src/ProductionWorker.cpp
     src/SiftSupervisor.cpp
     src/TeamLeader.cpp
