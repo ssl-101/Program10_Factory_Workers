@@ -26,4 +26,4 @@ void ShiftSupervisor::print(bool showRole) const{
 }
 
 void ShiftSupervisor::setAnnualSalary(double value) { annualSalary = checkedNonNegative(value, "Annual salary"); }
-void ShiftSupervisor::setAnnualBonus(double value) { annualBonus = checkedNonNegative( "Annual production bonud"); }
+void ShiftSupervisor::setAnnualBonus(double value) { annualBonus = checkedNonNegative(value,  "Annual production bonus"); }

@@ -13,7 +13,7 @@ public:
     void print(bool showRole = true) const;
 
     int getShift() const { return shift; }
-    double gertHourlyRate() const { return hourlyRate; }
+    double getHourlyRate() const { return hourlyRate; }
 
     void setShift(int value);
     void setHourlyRate(double value) ;

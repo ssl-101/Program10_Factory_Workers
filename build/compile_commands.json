@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program10_Factory_Workers.dir/src/main.cpp.o -c /Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/main.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/main.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build/CMakeFiles/Program10_Factory_Workers.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program10_Factory_Workers.dir/src/Employee.cpp.o -c /Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/Employee.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/Employee.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build/CMakeFiles/Program10_Factory_Workers.dir/src/Employee.cpp.o"
+},
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program10_Factory_Workers.dir/src/ProductionWorker.cpp.o -c /Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/ProductionWorker.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/ProductionWorker.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build/CMakeFiles/Program10_Factory_Workers.dir/src/ProductionWorker.cpp.o"
+},
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program10_Factory_Workers.dir/src/ShiftSupervisor.cpp.o -c /Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/ShiftSupervisor.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/ShiftSupervisor.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build/CMakeFiles/Program10_Factory_Workers.dir/src/ShiftSupervisor.cpp.o"
+},
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program10_Factory_Workers.dir/src/TeamLeader.cpp.o -c /Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/TeamLeader.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/src/TeamLeader.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program10_Factory_Workers/build/CMakeFiles/Program10_Factory_Workers.dir/src/TeamLeader.cpp.o"
+}
+]

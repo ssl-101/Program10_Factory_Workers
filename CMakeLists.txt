@@ -14,7 +14,7 @@ add_executable(${PROJECT_NAME}
     src/main.cpp
     src/Employee.cpp
     src/ProductionWorker.cpp
-    src/SiftSupervisor.cpp
+    src/ShiftSupervisor.cpp
     src/TeamLeader.cpp
 )
 

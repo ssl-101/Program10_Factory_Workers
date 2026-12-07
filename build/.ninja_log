@@ -1,0 +1,9 @@
+# ninja log v7
+3	1158	1796683049744645650	CMakeFiles/Program10_Factory_Workers.dir/src/ProductionWorker.cpp.o	60a47e8c423c2d66
+2	1163	1796683049744402399	CMakeFiles/Program10_Factory_Workers.dir/src/Employee.cpp.o	36dda9b255c5ee5a
+16	1156	1796683643919914189	CMakeFiles/Program10_Factory_Workers.dir/src/TeamLeader.cpp.o	aad6ecab7f14b25f
+10	1101	1796683957009727362	CMakeFiles/Program10_Factory_Workers.dir/src/main.cpp.o	1f0332c8cf68715
+11	1103	1796683957010960449	CMakeFiles/Program10_Factory_Workers.dir/src/ProductionWorker.cpp.o	60a47e8c423c2d66
+11	1104	1796683957011208908	CMakeFiles/Program10_Factory_Workers.dir/src/ShiftSupervisor.cpp.o	f8f37e91726830ab
+11	1105	1796683957011427117	CMakeFiles/Program10_Factory_Workers.dir/src/TeamLeader.cpp.o	aad6ecab7f14b25f
+1105	1467	1796683958105083418	Program10_Factory_Workers	510613c81aa07b30

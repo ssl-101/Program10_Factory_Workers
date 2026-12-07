@@ -28,6 +28,6 @@ void TeamLeader::print(bool showRole) const {
 
 }
 
-void TeamLeader::setMonthlyBonus(double value) { monthlhyBonus = checkedNonNegative(value, "Monthly bonus"); }
+void TeamLeader::setMonthlyBonus(double value) { monthlyBonus = checkedNonNegative(value, "Monthly bonus"); }
 void TeamLeader::setRequiredTrainingHours(double value) { requiredTrainingHours = checkedNonNegative(value, "Required training hours"); }
 void TeamLeader:: setAttendedTrainingHours(double value) { attendedTrainingHours = checkedNonNegative(value, "Attended training hours"); }
